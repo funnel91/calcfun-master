@@ -1,0 +1,13 @@
+{
+  "name": "CalcFun Calculator",
+  "install": "echo 'Static site: no build or dependencies to install (jQuery is loaded from a CDN).'",
+  "terminals": [
+    {
+      "name": "static-server",
+      "command": "cd calcfun-master && python3 -m http.server 8080 --bind 0.0.0.0"
+    }
+  ],
+  "ports": [
+    8080
+  ]
+}
